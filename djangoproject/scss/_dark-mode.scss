@@ -356,3 +356,25 @@ html[data-theme="light"] .admonition {
         opacity: 0.5;
     }
 }
+
+/* Fundraising sponsor logos
+   Keep light backgrounds in dark mode for readability
+   Fixes #1431 */
+
+@media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) {
+        .fundraising .sponsor,
+        .fundraising .logo-grid li,
+        .fundraising .corporate-member {
+            background-color: #ffffff;
+        }
+    }
+}
+
+html[data-theme="dark"] {
+    .fundraising .sponsor,
+    .fundraising .logo-grid li,
+    .fundraising .corporate-member {
+        background-color: #ffffff;
+    }
+}
